@@ -1,0 +1,26 @@
+<web-app>
+
+   <!-- Context Parameters (ServletContext) -->
+   <context-param>
+      <param-name>appName</param-name>
+      <param-value>My Web Application</param-value>
+   </context-param>
+
+   <!-- Servlet Configuration -->
+   <servlet>
+      <servlet-name>MyServlet</servlet-name>
+      <servlet-class>com.example.MyServlet</servlet-class>
+
+      <!-- ServletConfig Parameters -->
+      <init-param>
+         <param-name>developer</param-name>
+         <param-value>Akshay</param-value>
+      </init-param>
+   </servlet>
+
+   <servlet-mapping>
+      <servlet-name>MyServlet</servlet-name>
+      <url-pattern>/config</url-pattern>
+   </servlet-mapping>
+
+</web-app>

@@ -1,0 +1,10 @@
+t10b
+<?xml version="1.0" encoding="UTF-8"?>
+<Book>
+    <Title>Introduction to XML</Title>
+    <Author>John Mathews</Author>
+    <ISBN>978-81-265-3012-1</ISBN>
+    <Publisher>Tata McGraw Hill</Publisher>
+    <Edition>3rd</Edition>
+    <Price>550</Price>
+</Book>
